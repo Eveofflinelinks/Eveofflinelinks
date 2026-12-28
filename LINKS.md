@@ -9,6 +9,15 @@ Dead link or wrong checksum? Report it on the
 
 ## Latest release
 
+[exe](https://www.mediafire.com/file/k1na8u1b4zz7ca7/Eve-Offline-Emulator-261229.3-Setup.exe/file)
+
+[deb](https://www.mediafire.com/file/qy2s2vtigtbh374/eve-offline-emulator_261229.3_amd64.deb/file)
+
+[tar.gz](https://www.mediafire.com/file/h8nbsw83awd4if7/Eve-Offline-Emulator-261229.3-linux-x64.tar.gz/file)
+
+## Old releases
+
+
 EVE Offline Emulator 261227.4
 
 [exe](https://www.mediafire.com/file/9au0lge4x54v6kz/Eve-Offline-Emulator-261227.4-Setup.exe/file)
