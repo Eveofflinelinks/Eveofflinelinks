@@ -9,13 +9,13 @@ Dead link or wrong checksum? Report it on the
 
 ## Latest release
 
-[exe](https://www.mediafire.com/file/mrb8o08i6wn9w09/Eve-Offline-Emulator-261229.8-Setup.exe/file)
+[exe](https://www.mediafire.com/file/4hzmq9yta9romhh/Eve-Offline-Emulator-261230.3-Setup.exe/file)
 
-[deb](https://www.mediafire.com/file/j6y2651cx72v9wf/eve-offline-emulator_261229.8_amd64.deb/file)
+[deb](https://www.mediafire.com/file/bcq3dhrme8pc497/eve-offline-emulator_261230.3_amd64.deb/file)
 
-[dmg](https://www.mediafire.com/file/vjesneeyrrxnr7n/Eve-Offline-Emulator-261229.8-macos-arm64.dmg/file)
+[tar.gz](https://www.mediafire.com/file/zot9zwk9fr451h5/Eve-Offline-Emulator-261230.3-linux-x64.tar.gz/file)
 
-[tar.gz](https://www.mediafire.com/file/0s0bdfo5p7g5y6h/Eve-Offline-Emulator-261229.8-linux-x64.tar.gz/file)
+[dmg](https://www.mediafire.com/file/a0nyql0h1lwlv9d/Eve-Offline-Emulator-261230.3-macos-arm64.dmg/file)
 
 
 ## Old releases
