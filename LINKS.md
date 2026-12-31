@@ -1,10 +1,7 @@
 # Download links
 
-All public download links for EVE Offline Emulator. The newest release is at the
-top. Every mirror of a release holds the same file: check its SHA-256 checksum
-before extracting it (see the [README](README.md#how-to-download)).
+All public download links for EVE Offline Emulator.
 
-Dead link or wrong checksum? Report it on the
 [Discord](https://discord.gg/3bEnCw5dDv).
 
 ## Latest release
